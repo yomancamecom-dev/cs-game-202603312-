@@ -1,0 +1,6 @@
+{
+  "name": "심야 편의점 진상 손님 감별기",
+  "description": "단일 index.html로 구현한 심야 편의점 주류·담배 신분증 검문 및 진상 손님 판별 웹 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
